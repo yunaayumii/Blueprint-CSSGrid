@@ -1,19 +1,32 @@
 body {
-    /* TODO: Remove default margin */
+  margin: 0;
 }
 
 .dashboard {
-    /* TODO: Set height, display, columns, rows, and grid-template-areas */
+  /* TODO: Set height, display, columns, rows, and grid-template-areas */
+  display: grid;
+  grid-template-areas:
+    "sidebar header"
+    "sidebar content";
+  grid-template-columns: 260px 1fr;
+  grid-template-rows: 70px 1fr;
+  height: 100vh;
 }
 
 .sidebar {
-    /* TODO: Assign grid-area and background color */
+  /* TODO: Assign grid-area and background color */
+  grid-area: sidebar;
+  background-color: #1e1e2f;
 }
 
 .header {
-    /* TODO: Assign grid-area and background color */
+  /* TODO: Assign grid-area and background color */
+  grid-area: header;
+  background-color: #27293d;
 }
 
 .content {
-    /* TODO: Assign grid-area and background color */
+  /* TODO: Assign grid-area and background color */
+  grid-area: content;
+  background-color: #111116;
 }
